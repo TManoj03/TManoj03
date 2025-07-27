@@ -1,36 +1,40 @@
 # Hi there, I'm Manoj Kumar 👋
 
-I'm a passionate React.js developer with a focus on crafting web applications and user interfaces that are not only visually appealing but also functional and performant.
+I'm a passionate **Full Stack Developer (MERN)** with 2 years of experience building modern web applications. I love crafting user-friendly interfaces and scalable backend systems that deliver value to users.
 
-## About Me
+---
 
-- 💻 Experienced React.js developer with a strong foundation in front-end development.
-- 🌐 Proficient in web technologies like HTML, CSS, JavaScript, and related libraries and frameworks.
-- 🔨 Skilled in modern front-end development tools and practices.
-- 📚 Continuous learner and technology enthusiast.
+## 💻 About Me
 
-## What I Do
+- 🧠 Experienced in **MongoDB, Express.js, React.js, and Node.js (MERN Stack)**
+- 🌐 Strong foundation in **HTML, CSS, JavaScript**, and modern frontend libraries like **Tailwind CSS**
+- 🔐 Skilled in **JWT-based authentication**, **role-based access**, and **API integration**
+- ☁️ Basic knowledge of **AWS** services like **EC2**, **S3**
+- 🛠️ Familiar with Git, GitHub, Postman, and deployment tools
 
-I specialize in front-end development and have had the privilege of working on a variety of exciting projects. My work typically includes:
+---
 
-- ✨ Creating engaging user interfaces and user experiences.
-- 📱 Developing responsive and mobile-friendly web applications.
-- 🚀 Optimizing performance for smooth user interactions.
-- 🧐 Ensuring code quality and maintainability.
-- 📦 Integrating third-party APIs and services.
+## 🚀 What I Do
 
-## Projects
+- ✨ Design and build responsive and performance-optimized UIs
+- ⚙️ Develop REST APIs and backend services with Express and MongoDB
+- 🔧 Maintain clean, scalable, and modular codebase
+- 📦 Integrate third-party services and APIs
+- 🧪 Focus on user experience, code quality, and maintainability
 
-Here are some of the projects I've worked on:
+---
 
-- [Furniture Website UI](https://furniturewebsite.onrender.com/)
+## 📂 Projects
 
-Feel free to explore my GitHub repositories for more of my work!
+- 🪑 [Furniture Website UI](https://furniturewebsite.onrender.com/)
+- 🗂️ [View More Projects](https://github.com/manojkumar0304?tab=repositories)
 
-## Connect With Me
+---
 
-- 📧 You can reach out to me at [manojk030401@gmail.com](mailto:manojk030401@gmail.com).
-- 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/manoj-kumar-t-4a7710235).
-- 🌐 Visit my [portfolio website](https://manoj-portfolio-7dd3.onrender.com/) to see more of my work.
+## 🌐 Connect With Me
 
-Let's collaborate and build amazing web experiences together! 🚀
+- 📧 Email: [manojk030401@gmail.com](mailto:manojk030401@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/manoj-kumar-t-4a7710235](https://www.linkedin.com/in/manoj-kumar-t-4a7710235)
+- 🧑‍💻 Portfolio: [manoj-portfolio](https://manoj-bitj.onrender.com)
+
+Let's connect and build something great together! 🚀
