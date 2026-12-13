@@ -1,6 +1,6 @@
 # Hi there, I'm Manoj Kumar 👋
 
-I'm a passionate **Full Stack Developer with nearly 3 years of experience** building scalable web applications and enterprise-grade products. I specialize in developing modern frontend applications, backend services, and REST APIs using React.js, TypeScript, Node.js, and NestJS.
+I'm a passionate **Full Stack Developer with 3 years 6 months of experience** building scalable web applications and enterprise-grade products. I specialize in developing modern frontend applications, backend services, and REST APIs using React.js, TypeScript, Node.js, and NestJS.
 
 I enjoy solving complex problems, modernizing legacy applications, and building maintainable software that delivers real business value.
 
