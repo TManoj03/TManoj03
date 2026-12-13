@@ -62,9 +62,11 @@ I enjoy solving complex problems, modernizing legacy applications, and building 
 **Tools & Technologies**
 - Git & GitHub
 - GitLab
+- BitBucket
 - Postman
-- React Grid Layout
-- VS Code
+- VS Code IDE
+- Antigravity IDE
+- Claude Code AI
 
 ---
 
@@ -73,14 +75,6 @@ I enjoy solving complex problems, modernizing legacy applications, and building 
 - 🪑 [Furniture Website UI](https://furniturewebsite.onrender.com/)
 - 🗂️ [Explore My GitHub Repositories](https://github.com/manojkumar0304?tab=repositories)
 - 🌐 [My Portfolio](https://manoj-bitj.onrender.com)
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=manojkumar0304&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=manojkumar0304&layout=compact&theme=tokyonight)
 
 ---
 
