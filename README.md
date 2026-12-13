@@ -73,7 +73,7 @@ I enjoy solving complex problems, modernizing legacy applications, and building 
 ## 📂 Projects
 
 - 🪑 [Furniture Website UI](https://furniturewebsite.onrender.com/)
-- 🗂️ [Explore My GitHub Repositories](https://github.com/manojkumar0304?tab=repositories)
+- 🗂️ [Explore My GitHub Repositories]((https://github.com/TManoj03?tab=repositories))
 - 🌐 [My Portfolio](https://manoj-bitj.onrender.com)
 
 ---
@@ -82,7 +82,7 @@ I enjoy solving complex problems, modernizing legacy applications, and building 
 
 - 📧 Email: [manojk030401@gmail.com](mailto:manojk030401@gmail.com)
 - 💼 LinkedIn: [Manoj Kumar](https://www.linkedin.com/in/manoj-kumar-t-4a7710235)
-- 🧑‍💻 GitHub: [manojkumar0304](https://github.com/manojkumar0304)
+- 🧑‍💻 GitHub: [manojkumar0304](https://github.com/TManoj03)
 - 🌐 Portfolio: [manoj-portfolio](https://manoj-bitj.onrender.com)
 
 ---
