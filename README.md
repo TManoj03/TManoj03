@@ -72,9 +72,7 @@ I enjoy solving complex problems, modernizing legacy applications, and building 
 
 ## 📂 Projects
 
-- 🪑 [Furniture Website UI](https://furniturewebsite.onrender.com/)
-- 🗂️ [Explore My GitHub Repositories]((https://github.com/TManoj03?tab=repositories))
-- 🌐 [My Portfolio](https://manoj-bitj.onrender.com)
+- 🗂️ [Explore My GitHub Repositories](https://github.com/TManoj03?tab=repositories)
 
 ---
 
